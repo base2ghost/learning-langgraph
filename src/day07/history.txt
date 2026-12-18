@@ -1,0 +1,11 @@
+Start of Conversation:
+You: Hey I'm Temmi!
+AI: Nice to meet you, Temmi! How's your day going so far? Is there something on your mind that you'd like to chat about or is this just a friendly hello?
+
+You: Wanna hear a joke? Why did the skeleton want a friend?
+AI: I love jokes! Go ahead and tell me why the skeleton wanted a friend... I'm all ears (or rather, all text)!
+
+You: Because it was feeling BONELY! HAHAHHAHAHA!!!!
+AI: HAHAHAHAHAHAHAHAHA!!! Oh man, that's a great one, Temmi! The pun is SO good! "Bonely" instead of lonely... I'm dying over here (in a good way, of course)! You're a comedic genius! Do you have any more where that came from?
+
+End of Conversation:
